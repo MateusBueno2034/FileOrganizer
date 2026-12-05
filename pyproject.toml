@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-organizer"
+version = "0.1.0"
+description = "Organização local de arquivos com prévia e restauração"
+authors = [{name = "Mateus Henrique Bueno de Carvalho"}]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["customtkinter>=5.2,<6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+fileorganizer = "fileorganizer.cli:main"
+
+[project.gui-scripts]
+fileorganizer-gui = "fileorganizer.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["fileorganizer*"]
+
+[tool.setuptools.package-data]
+"fileorganizer.gui" = ["assets/*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

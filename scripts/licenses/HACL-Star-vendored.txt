@@ -1,0 +1,37 @@
+CPython 3.14.3 / Modules/_hacl: Hacl_HMAC.c, Hacl_HMAC.h, Hacl_Hash_Blake2b.c, Hacl_Hash_Blake2b.h, Hacl_Hash_Blake2b_Simd256.c, Hacl_Hash_Blake2b_Simd256.h, Hacl_Hash_Blake2s.c, Hacl_Hash_Blake2s.h, Hacl_Hash_Blake2s_Simd128.c, Hacl_Hash_Blake2s_Simd128.h, Hacl_Hash_MD5.c, Hacl_Hash_MD5.h, Hacl_Hash_SHA1.c, Hacl_Hash_SHA1.h, Hacl_Hash_SHA2.c, Hacl_Hash_SHA2.h, Hacl_Hash_SHA3.c, Hacl_Hash_SHA3.h, Hacl_Streaming_HMAC.c, Hacl_Streaming_HMAC.h, Hacl_Streaming_Types.h, internal/Hacl_HMAC.h, internal/Hacl_Hash_Blake2b.h, internal/Hacl_Hash_Blake2b_Simd256.h, internal/Hacl_Hash_Blake2s.h, internal/Hacl_Hash_Blake2s_Simd128.h, internal/Hacl_Hash_MD5.h, internal/Hacl_Hash_SHA1.h, internal/Hacl_Hash_SHA2.h, internal/Hacl_Hash_SHA3.h, internal/Hacl_Impl_Blake2_Constants.h, internal/Hacl_Streaming_HMAC.h, internal/Hacl_Streaming_Types.h
+
+/* MIT License
+ *
+ * Copyright (c) 2016-2022 INRIA, CMU and Microsoft Corporation
+ * Copyright (c) 2022-2023 HACL* Contributors
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
+CPython 3.14.3 / Modules/_hacl: include/krml/FStar_UInt128_Verified.h, include/krml/FStar_UInt_8_16_32_64.h
+
+/*
+  Copyright (c) INRIA and Microsoft Corporation. All rights reserved.
+  Licensed under the Apache 2.0 and MIT Licenses.
+*/
+
+CPython 3.14.3 / Modules/_hacl: include/krml/fstar_uint128_struct_endianness.h, include/krml/internal/compat.h, include/krml/internal/target.h, include/krml/internal/types.h, include/krml/lowstar_endianness.h
+
+/* Copyright (c) INRIA and Microsoft Corporation. All rights reserved.
+   Licensed under the Apache 2.0 and MIT Licenses. */
