@@ -1,4 +1,4 @@
-# Dependências do build Windows x64, verificadas com CPython 3.14.3.
+# Dependências do build Windows x64, verificadas com CPython 3.14.10.
 altgraph==0.17.5
 customtkinter==5.2.2
 darkdetect==0.8.0
