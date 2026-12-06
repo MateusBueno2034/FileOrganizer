@@ -21,14 +21,14 @@ A captura mostra um conflito resolvido na prévia com o destino `Documentos\leit
 
 ## Executável para Windows x64
 
-A publicação da **v0.1.0** no GitHub está pendente. Quando estiver disponível:
+Pré-requisito: [Microsoft Visual C++ Redistributable v14 x64 oficial](https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist/).
 
 1. No repositório do FileOrganizer, abra **Releases → v0.1.0 → Assets** e baixe `FileOrganizer-0.1.0-windows-x64.zip`. O arquivo `.zip.sha256` correspondente permite conferir a integridade do download.
 2. Extraia todo o ZIP para uma pasta de sua escolha.
 3. Abra a pasta `FileOrganizer` e dê dois cliques em `FileOrganizer.exe`. O pacote inclui Python, Tcl/Tk e os recursos do CustomTkinter. Mantenha `_internal` ao lado do executável.
 4. Para criar um atalho sem privilégios administrativos, clique com o botão direito no executável e selecione **Enviar para > Área de trabalho (criar atalho)**. No Windows 11, abra **Mostrar mais opções** para acessar esse menu.
 
-O executável abre diretamente na interface gráfica. A distribuição atual é local e o executável está sem assinatura digital.
+O executável abre diretamente na interface gráfica e está sem assinatura digital.
 
 ## Pré-requisitos e instalação pelo código-fonte
 
@@ -46,7 +46,7 @@ Em ambientes onde o comando é `python` ou `python3`, use-o para criar o ambient
 
 ## Compilação do executável
 
-Use Windows x64 com a distribuição oficial do CPython **3.14.3 x64**, correspondente aos avisos dos componentes nativos. Na raiz do projeto, execute no PowerShell:
+Use Windows x64 com a distribuição oficial do CPython **3.14.10 x64**, correspondente aos avisos dos componentes nativos. Na raiz do projeto, execute no PowerShell:
 
 ```powershell
 py -3.14 -m venv .venv-build
@@ -54,7 +54,7 @@ py -3.14 -m venv .venv-build
 .\.venv-build\Scripts\python scripts/build_windows.py
 ```
 
-O build gera `dist/FileOrganizer/FileOrganizer.exe` com suas dependências na mesma pasta. A configuração `onedir` do PyInstaller permite que o programa abra sem extrair os componentes a cada execução. Para uma futura GitHub Release, use `dist/FileOrganizer-<versão>-windows-x64.zip` e o arquivo `.zip.sha256` correspondente. A versão vem do `pyproject.toml` e as versões das dependências do build estão fixadas.
+O build gera `dist/FileOrganizer/FileOrganizer.exe` com suas dependências na mesma pasta. A configuração `onedir` do PyInstaller permite que o programa abra sem extrair os componentes a cada execução. Os anexos da Release são `dist/FileOrganizer-<versão>-windows-x64.zip` e o arquivo `.zip.sha256` correspondente. A versão vem do `pyproject.toml` e as versões das dependências do build estão fixadas. O pacote usa a implementação nativa do SHA-256 do CPython e dispensa o OpenSSL.
 
 ## Interface gráfica
 
